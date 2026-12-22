@@ -5,7 +5,8 @@ import { groupDigits } from "@/lib/format";
 import { typo } from "@/lib/typography";
 
 /**
- * Narxlar va bepul/Premium chegarasi — loyiha egasi qarorlari (CLAUDE.md, 9-bo'lim: 2026-09-25 va 2026-09-26).
+ * Narxlar va bepul/Premium chegarasi — loyiha egasi qarorlari (CLAUDE.md, 9-bo'lim: 2026-09-25, 2026-09-26; 2026-11-26 dan
+ * bepul qism faqat A1 da emas — har darajaning boshida: 5 ta qism, 100 so'z, 2 ta dars).
  * Narxlar so'mda: Google Play'dagi obunalar O'zbekistonda so'mda qo'yilgan (docs/store/play/obunalar.txt, 2026-11-10) va
  * saytdagi bir martalik to'lov (Payme, /premium, ilova serveridagi WEB_PRICES_UZS) — xuddi shu summalar. Narx o'zgarsa —
  * uchala joyda birga. To'lov jonli bo'lganda (site.webPayments) har reja kartasi /premium/?plan=<key> ga olib boradi —
@@ -46,9 +47,9 @@ export const freeTier = typo({
   period: "doim",
   items: [
     `Toʻliq lugʻat: ${groupDigits(facts.dictionaryWords)}+ soʻz, qidiruv va talaffuz`,
-    "Oʻyinlar: A1 ning dastlabki 5 ta qismi",
-    "Kartochkalar: A1 ning dastlabki 100 soʻzi, kuniga 10 tadan",
-    "Grammatika: A1 dan 2 ta dars",
+    "Oʻyinlar va soʻz yodlash: har darajaning (A1–C1) dastlabki 5 ta qismi",
+    "Kartochkalar: har darajaning dastlabki 100 soʻzi, kuniga 10 tadan",
+    "Grammatika: har darajadan 2 ta dars",
     "Oʻqish matnlari: har darajadan 5 tadan",
     "Mavzular: dastlabki 2 ta mavzu, A1 soʻzlari",
   ],

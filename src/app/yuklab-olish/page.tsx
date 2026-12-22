@@ -28,7 +28,7 @@ const facts = [
   {
     icon: BookOpen,
     title: "Lugʻat — doim bepul",
-    text: "65 000+ soʻz, qidiruv va talaffuz bepul; A1 boʻyicha tanishuv qismi ham bepul.",
+    text: "65 000+ soʻz, qidiruv va talaffuz bepul; har darajaning (A1–C1) boshi ham bepul.",
     link: { href: "/narxlar", label: "Bepul va Premium" },
   },
   {

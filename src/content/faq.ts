@@ -58,7 +58,7 @@ export function getFaq({
     },
     {
       question: "Nimalar bepul?",
-      answer: `Lugʻat toʻliq bepul: ${groupDigits(facts.dictionaryWords)}+ soʻz, qidiruv va talaffuz. Bundan tashqari A1 dan 5 ta oʻyin qismi, kartochkalarda dastlabki 100 soʻz (kuniga 10 tadan), 2 ta grammatika darsi, har darajadan 5 tadan oʻqish matni va 2 ta mavzu bepul.`,
+      answer: `Lugʻat toʻliq bepul: ${groupDigits(facts.dictionaryWords)}+ soʻz, qidiruv va talaffuz. Bundan tashqari har darajaning (A1–C1) boshi bepul: 5 ta oʻyin va soʻz yodlash qismi, kartochkalarda dastlabki 100 soʻz (kuniga 10 tadan), 2 ta grammatika darsi va 5 ta oʻqish matni. Yana 2 ta mavzu ham bepul.`,
     },
     {
       question: "Premium qancha turadi va qanday toʻlanadi?",
