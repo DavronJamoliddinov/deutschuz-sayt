@@ -49,9 +49,10 @@ export const freeTier = typo({
     `Toʻliq lugʻat: ${groupDigits(facts.dictionaryWords)}+ soʻz, qidiruv va talaffuz`,
     "Oʻyinlar va soʻz yodlash: har darajaning (A1–C1) dastlabki 5 ta qismi",
     "Kartochkalar: har darajaning dastlabki 100 soʻzi, kuniga 10 tadan",
-    "Grammatika: har darajadan 2 ta dars",
+    "Grammatika: har darajadan 2 ta dars (A1–B1 da videosi bilan)",
     "Oʻqish matnlari: har darajadan 5 tadan",
     "Mavzular: dastlabki 2 ta mavzu, A1 soʻzlari",
+    `Oʻz soʻzlarim: jami ${facts.ownWordsFree} ta soʻzgacha`,
   ],
 } as const);
 
@@ -60,9 +61,10 @@ export const premiumTier = typo({
   tagline: "Hamma narsa ochiq",
   items: [
     "A1–C1: barcha oʻyinlar va kartochkalar",
-    `${facts.grammarLessons} ta grammatika darsi, A1–C1`,
+    `${facts.grammarLessons} ta grammatika darsi (A1–C1), ${facts.grammarVideos} tasi video bilan`,
     `Barcha oʻqish matnlari va ${facts.topics} ta mavzu`,
-    "«AI tushuntir», gapirish mashqlari va AI yordamchi — kunlik limit bilan",
+    "«AI tushuntir», gapirish mashqlari, AI imtihonchi Herr va Frau Streng, AI yordamchi — kunlik limit bilan",
+    "Oʻz soʻzlarim: cheksiz roʻyxat va rasmdan soʻz olish",
     "Kengaytirilgan lugʻat uchun oflayn talaffuz paketi",
   ],
   featuredLabel: "Tavsiya etamiz",

@@ -86,6 +86,35 @@ export const howItWorks = typo({
   ],
 } as const);
 
+/* ---------- Ilovada yangi ---------- */
+export const whatsNew = typo({
+  eyebrow: "Ilovada yangi",
+  title: "Uchta yangilik — gapirish, soʻzlar va grammatika uchun.",
+  lead: "Ilovaning yangi versiyasidagi imkoniyatlar — koʻrish uchun ilovani yangilang. Har biri haqida batafsil — imkoniyatlar sahifasida.",
+  open: "Batafsil",
+  premium: "Premium",
+  items: [
+    {
+      href: "/imkoniyatlar#streng",
+      title: "Herr va Frau Streng",
+      text: "Javobingizni ovozdan eshitadigan AI imtihonchi: xatolar ustidan oʻzbekcha hazil qiladi, tuzatadi va olti mezon boʻyicha ball qoʻyadi.",
+      premium: true,
+    },
+    {
+      href: "/imkoniyatlar#oz-sozlarim",
+      title: "Oʻz soʻzlarim",
+      text: `Daftaringizdagi soʻzlarni yozing yoki rasmga oling — ilova ulardan roʻyxat tuzadi va kartochka, test, juftlash bilan yodlatadi. ${facts.ownWordsFree} ta soʻzgacha bepul; rasmdan olish — Premiumʼda.`,
+      premium: false,
+    },
+    {
+      href: "/imkoniyatlar#grammatika",
+      title: `${facts.grammarVideos} ta grammatika video darsi`,
+      text: "A1, A2 va B1 mavzulari oʻzbek tilida, subtitr bilan tushuntiriladi. Shu darajalarning har birida dastlabki ikki darsning videosi bepul.",
+      premium: false,
+    },
+  ],
+} as const);
+
 /* ---------- Bosh sahifadan boshqa sahifalarga ---------- */
 export const explore = typo({
   eyebrow: "Batafsil",

@@ -1,4 +1,5 @@
 import { typo } from "@/lib/typography";
+import { facts } from "./facts";
 
 /**
  * Darajalar bo'yicha mavjud kontent (CLAUDE.md: 7-bo'lim — grammatika, 17 — videolar, 20 — matnlar,
@@ -29,7 +30,7 @@ export const levels: Level[] = typo([
     code: "A1",
     name: "Boshlangʻich",
     summary: "Oʻzingizni tanishtirish, oddiy savollar va kundalik iboralar.",
-    items: ["14 ta grammatika darsi", "30 ta oʻqish matni", "30 ta video dars", "Goethe va telc formatida gapirish"],
+    items: ["14 ta grammatika darsi — hammasi video bilan", "30 ta oʻqish matni", "30 ta video dars", "Goethe va telc formatida gapirish"],
     vocabulary: "Goethe A1 roʻyxati asosida",
     topics: ["alifbo va talaffuz", "sein va haben", "artikllar", "modal feʼllar"],
   },
@@ -37,7 +38,7 @@ export const levels: Level[] = typo([
     code: "A2",
     name: "Asosiy",
     summary: "Kundalik vaziyatlar: xarid, yoʻl, uy va ish haqida suhbat.",
-    items: ["20 ta grammatika darsi", "30 ta oʻqish matni", "30 ta video dars", "Goethe va telc formatida gapirish"],
+    items: ["20 ta grammatika darsi — hammasi video bilan", "30 ta oʻqish matni", "30 ta video dars", "Goethe va telc formatida gapirish"],
     vocabulary: "Goethe A2 roʻyxati va kundalik soʻzlar",
     topics: ["Perfekt", "Dativ", "sifat qoʻshimchalari", "weil, dass, wenn"],
   },
@@ -45,7 +46,7 @@ export const levels: Level[] = typo([
     code: "B1",
     name: "Oʻrta",
     summary: "Ish, oʻqish va sayohatda erkin muloqot, oʻz fikrini bildirish.",
-    items: ["20 ta grammatika darsi", "30 ta oʻqish matni", "30 ta video dars", "Goethe va telc formatida gapirish"],
+    items: [`20 ta grammatika darsi, ${facts.grammarVideosByLevel.B1} tasi video bilan`, "30 ta oʻqish matni", "30 ta video dars", "Goethe va telc formatida gapirish"],
     vocabulary: "Goethe B1 roʻyxati asosida",
     topics: ["Präteritum", "Passiv", "Konjunktiv II", "nisbiy gaplar"],
   },

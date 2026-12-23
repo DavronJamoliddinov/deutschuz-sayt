@@ -114,7 +114,7 @@ Barcha matnlar va raqamlar kodga tegmasdan tahrirlanadi — `src/content/`:
 | `reading.ts` | O'qish namunasi: matn, gap tarjimalari, so'zlar lug'ati |
 | `support.ts` | Qo'llab-quvvatlash: email va Telegram (footer, «Savollar» → `#aloqa` — App Store «Support URL», `/premium/`) |
 | `news.ts` | Yangiliklar: maqolalar, manbalar, sahifa matnlari (pastda «Yangiliklar») |
-| `features.ts`, `demo.ts`, `levels.ts`, `showcase.ts`, `exam.ts`, `pricing.ts`, `faq.ts` | Tegishli bo'limlar |
+| `features.ts`, `demo.ts`, `levels.ts`, `showcase.ts`, `exam.ts`, `streng.ts`, `pricing.ts`, `faq.ts` | Tegishli bo'limlar |
 
 - O'zbek imlosi: `oʻ`, `gʻ` — U+02BB (`ʻ`), tutuq belgisi — U+02BC (`ʼ`), qo'shtirnoq — `«…»`.
 - Tire oldidagi bo'shliq avtomatik bo'linmas qilinadi (`src/lib/typography.ts`) — tire qator boshida qolmaydi.
@@ -159,8 +159,8 @@ src/
   components/
     layout/       Navbar (joriy sahifa, mobil menyu), Footer
     sections/     Hero, FactsBand, Approach, Features, VocabularyDemo (+DemoWidget), HowItWorks, LearningPath
-                  (+LevelTrack), ProductShowcase, ExamPrep, Pricing, FAQ (+Accordion), ReadingSpotlight (+ReadingDemo),
-                  ExploreLinks, NewsSpotlight, FinalCTA
+                  (+LevelTrack), ProductShowcase, WhatsNew, ExamPrep, StrengSpotlight, Pricing, FAQ (+Accordion),
+                  ReadingSpotlight (+ReadingDemo), ExploreLinks, NewsSpotlight, FinalCTA
     news/         yangiliklar: kartochkalar, vizual (UnitGrid — katakchalar), maqola qismlari, ulashish, matn belgilash
     mockups/      ilova ekranlari (HTML/CSS bilan chizilgan, ilovaning dizayn tiliga mos), telefon ramkasi
     motion/       MotionProvider, scroll-reveal kuzatuvchisi, sahifa ichidagi (#) havolalar, sanash, parallaks

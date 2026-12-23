@@ -58,7 +58,7 @@ export function getFaq({
     },
     {
       question: "Nimalar bepul?",
-      answer: `Lugʻat toʻliq bepul: ${groupDigits(facts.dictionaryWords)}+ soʻz, qidiruv va talaffuz. Bundan tashqari har darajaning (A1–C1) boshi bepul: 5 ta oʻyin va soʻz yodlash qismi, kartochkalarda dastlabki 100 soʻz (kuniga 10 tadan), 2 ta grammatika darsi va 5 ta oʻqish matni. Yana 2 ta mavzu ham bepul.`,
+      answer: `Lugʻat toʻliq bepul: ${groupDigits(facts.dictionaryWords)}+ soʻz, qidiruv va talaffuz. Bundan tashqari har darajaning (A1–C1) boshi bepul: 5 ta oʻyin va soʻz yodlash qismi, kartochkalarda dastlabki 100 soʻz (kuniga 10 tadan), 2 ta grammatika darsi (A1–B1 da videosi bilan) va 5 ta oʻqish matni. Yana 2 ta mavzu va «Oʻz soʻzlarim» roʻyxatlarida jami ${facts.ownWordsFree} ta soʻz ham bepul.`,
     },
     {
       question: "Premium qancha turadi va qanday toʻlanadi?",
@@ -78,7 +78,7 @@ export function getFaq({
     },
     {
       question: "Qaysi darajalar mavjud?",
-      answer: `Soʻzlar, oʻyinlar va kartochkalar — A1–C1 (${groupDigits(facts.learningWords)} ta oʻquv soʻzi); grammatika — A1–C1 (${facts.grammarLessons} ta dars); oʻqish matnlari — A1–C1 (${facts.texts} ta); video darslar — A1–C1 (${facts.videos} ta); gapirish mashqlari — A1–B2.`,
+      answer: `Soʻzlar, oʻyinlar va kartochkalar — A1–C1 (${groupDigits(facts.learningWords)} ta oʻquv soʻzi); grammatika — A1–C1 (${facts.grammarLessons} ta dars; A1–B1 dagi ${facts.grammarVideos} tasi video bilan); oʻqish matnlari — A1–C1 (${facts.texts} ta); video darslar — A1–C1 (${facts.videos} ta); gapirish mashqlari — A1–B2; AI imtihonchi Herr va Frau Streng — A1–C1.`,
     },
     {
       question: "Tarjimalar qanday tayyorlangan?",
@@ -88,7 +88,11 @@ export function getFaq({
     {
       question: "AI qanday yordam beradi?",
       answer:
-        "«AI tushuntir» soʻz yoki gapni oʻzbek tilida tushuntiradi. Gapirish mashqlarida darajani (A1–B2) va shu darajadagi vazifani tanlaysiz — AI imtihonchi yoki suhbatdosh boʻlib, suhbatni oʻsha vazifa doirasida olib boradi. AI yordamchi esa nemis tili boʻyicha savollaringizga javob beradi. Bu funksiyalar Premium obunada, kunlik limit bilan ishlaydi; birinchi foydalanishda 18 yoshdan kattaligingizni tasdiqlaysiz.",
+        "«AI tushuntir» soʻz yoki gapni oʻzbek tilida tushuntiradi. Gapirish mashqlarida darajani (A1–B2) va shu darajadagi vazifani tanlaysiz — AI imtihonchi yoki suhbatdosh boʻlib, suhbatni oʻsha vazifa doirasida olib boradi. Herr va Frau Streng — ovozli AI imtihonchi (A1–C1): javobingizni eshitadi, xatolar ustidan oʻzbekcha hazil qilib tuzatadi va ball qoʻyadi. AI yordamchi esa nemis tili boʻyicha savollaringizga javob beradi. Bu funksiyalar Premium obunada, kunlik limit bilan ishlaydi; birinchi foydalanishda 18 yoshdan kattaligingizni tasdiqlaysiz.",
+    },
+    {
+      question: "Oʻz soʻzlarimni ilovaga kirita olamanmi?",
+      answer: `Ha. «Oʻz soʻzlarim» boʻlimida soʻzlarni har qatorga bittadan yozasiz yoki daftar va darslik sahifasini rasmga olasiz. Ilova ularni lugʻatdan topib roʻyxat tuzadi (lugʻatda topilmagan soʻzlar qoʻshilmaydi), keyin shu soʻzlarni kartochka, test va juftlash orqali yodlaysiz. Jami ${facts.ownWordsFree} ta soʻzgacha bepul; cheksiz roʻyxat va rasmdan soʻz olish — Premiumʼda. Rasm faqat soʻzlarni aniqlash uchun yuboriladi va saqlanmaydi.`,
     },
     {
       question: "Ilova sertifikat beradimi?",

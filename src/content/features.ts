@@ -11,7 +11,9 @@ export const featuresIntro = typo({
 } as const);
 
 export type FeatureTile = {
-  key: "dictionary" | "learn" | "games" | "grammar" | "speaking" | "reading" | "videos";
+  key: "dictionary" | "learn" | "games" | "wordlists" | "grammar" | "speaking" | "reading" | "videos";
+  /** Langar: boshqa sahifalardan «/imkoniyatlar#…» havolasi shu plitkaga olib keladi. */
+  id?: string;
   kicker: string;
   title: string;
   text: string;
@@ -40,10 +42,18 @@ export const featureTiles: FeatureTile[] = typo([
     text: "Har bir oʻyin oʻsha 20 soʻzlik qismlar bilan ishlaydi — natija foizda saqlanadi, xatolar takrorlashga tushadi.",
   },
   {
+    key: "wordlists",
+    id: "oz-sozlarim",
+    kicker: "Oʻz soʻzlarim",
+    title: "Daftaringizdagi soʻzlarni yozing yoki rasmga oling",
+    text: `Kursda yoki darslikda uchragan soʻzlarni har qatorga bittadan yozing yoki sahifani rasmga oling. Ilova ularni lugʻatdan topib roʻyxat tuzadi, keyin shu soʻzlarni kartochka, test va juftlash orqali yodlaysiz. Jami ${facts.ownWordsFree} ta soʻzgacha bepul; cheksiz roʻyxat va rasmdan soʻz olish — Premiumʼda.`,
+  },
+  {
     key: "grammar",
+    id: "grammatika",
     kicker: "Grammatika",
     title: `${facts.grammarLessons} ta dars: A1 dan C1 gacha`,
-    text: "Qoida oʻzbek tilida, jadvallar, talaffuzli misollar, tipik xatolar va har darsda 10 ta mashq — javobni yozib tekshirasiz.",
+    text: `Qoida oʻzbek tilida, jadvallar, talaffuzli misollar, tipik xatolar va har darsda 10 ta mashq — javobni yozib tekshirasiz. Yangi: ${facts.grammarVideos} ta darsga video qoʻshildi (A1 — ${facts.grammarVideosByLevel.A1}, A2 — ${facts.grammarVideosByLevel.A2}, B1 — ${facts.grammarVideosByLevel.B1}): mavzu oʻzbek tilida, subtitr bilan tushuntiriladi.`,
   },
   {
     key: "speaking",

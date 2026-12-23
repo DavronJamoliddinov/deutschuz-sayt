@@ -14,6 +14,9 @@ export const facts = {
   wordForms: 350_000,
   /** Grammatika: A1 14, A2 20, B1 20, B2 18, C1 16. */
   grammarLessons: 88,
+  /** Grammatika video darslari (2026-12): A1 14, A2 20, B1 11 — o'zbekcha tushuntirish, subtitr bilan. B2 va C1 da yo'q. */
+  grammarVideos: 45,
+  grammarVideosByLevel: { A1: 14, A2: 20, B1: 11 },
   /** Gapirish: imtihon formatidagi 92 + hayotiy vaziyatlar 185. */
   speakingTasks: 277,
   situationCategories: 10,
@@ -26,5 +29,7 @@ export const facts = {
   topics: 20,
   /** A1–A2 so'zlari uchun chizilgan rasmlar. */
   wordImages: 1_292,
-  asOf: "2026-yil noyabr",
+  /** «O'z so'zlarim»: bepul rejada jami shuncha o'z so'zi; cheksiz ro'yxat va rasmdan so'z olish — Premium. */
+  ownWordsFree: 50,
+  asOf: "2026-yil dekabr",
 } as const;

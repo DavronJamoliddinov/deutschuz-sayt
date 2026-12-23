@@ -4,14 +4,18 @@ import {
   ArrowRight,
   BookOpen,
   BookText,
+  Camera,
+  Check,
   CirclePlay,
   GraduationCap,
   Headphones,
+  Images,
   Keyboard,
   Languages,
   Layers,
   Lightbulb,
   MessagesSquare,
+  NotebookPen,
   PenLine,
   Play,
   Puzzle,
@@ -20,6 +24,7 @@ import {
   Sparkles,
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
+import { facts } from "@/content/facts";
 import { extraFeatures, featureTiles, featuresIntro, gameNames, smallFeatures, type FeatureTile } from "@/content/features";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { cn } from "@/lib/cn";
@@ -28,6 +33,7 @@ const TILE_ICON: Record<FeatureTile["key"], LucideIcon> = {
   dictionary: BookOpen,
   learn: Layers,
   games: Puzzle,
+  wordlists: NotebookPen,
   grammar: GraduationCap,
   speaking: MessagesSquare,
   reading: BookText,
@@ -38,16 +44,18 @@ const TILE_LAYOUT: Record<FeatureTile["key"], string> = {
   dictionary: "md:col-span-2 lg:col-span-7",
   learn: "lg:col-span-5",
   games: "lg:col-span-5",
+  wordlists: "md:col-span-2 lg:col-span-7",
   grammar: "md:col-span-2 lg:col-span-7",
-  speaking: "lg:col-span-4",
-  reading: "lg:col-span-4",
-  videos: "md:col-span-2 lg:col-span-4",
+  speaking: "lg:col-span-5",
+  reading: "lg:col-span-6",
+  videos: "md:col-span-2 lg:col-span-6",
 };
 
 const VISUALS: Record<FeatureTile["key"], () => ReactNode> = {
   dictionary: DictionaryVisual,
   learn: LearnVisual,
   games: GamesVisual,
+  wordlists: WordlistsVisual,
   grammar: GrammarVisual,
   speaking: SpeakingVisual,
   reading: ReadingVisual,
@@ -76,10 +84,11 @@ export function Features({ withHeader = true }: { withHeader?: boolean }) {
             return (
               <article
                 key={tile.key}
+                id={tile.id}
                 data-reveal
                 style={{ "--reveal-delay": `${(index % 3) * 70}ms` } as CSSProperties}
                 className={cn(
-                  "group flex flex-col overflow-hidden rounded-[26px] bg-white p-6 shadow-card ring-1 ring-ink/[0.06] sm:p-7",
+                  "group flex scroll-mt-[84px] flex-col overflow-hidden rounded-[26px] bg-white p-6 shadow-card ring-1 ring-ink/[0.06] sm:p-7",
                   "transition-[transform,box-shadow] duration-500 ease-out-expo hover:-translate-y-1 hover:shadow-lift",
                   TILE_LAYOUT[tile.key],
                 )}
@@ -249,6 +258,64 @@ function GamesVisual() {
   );
 }
 
+function WordlistsVisual() {
+  const typed = ["Wohnung", "Termin", "anmelden"];
+  const found: [string, string, string, string][] = [
+    ["die", "text-die", "Wohnung", "kvartira"],
+    ["der", "text-der", "Termin", "qabul vaqti"],
+    ["", "", "anmelden", "roʻyxatdan oʻtmoq"],
+  ];
+  return (
+    <div aria-hidden className="grid gap-3 sm:grid-cols-2">
+      <div className="flex flex-col rounded-[20px] bg-app-bg p-4 text-app-ink">
+        <div className="text-[11px] font-semibold uppercase tracking-[0.08em] text-app-muted">Har qatorga bitta soʻz</div>
+        <div className="mt-2.5 flex-1 rounded-xl bg-white px-3.5 py-1 text-[15px] font-medium">
+          {typed.map((word, index) => (
+            <div key={word} className="flex items-center border-b border-app-bg py-2 last:border-b-0">
+              {word}
+              {index === typed.length - 1 && <span className="ml-0.5 h-[18px] w-[2px] rounded-full bg-app" />}
+            </div>
+          ))}
+        </div>
+        <div className="mt-3 flex flex-wrap gap-2 text-[12.5px] font-semibold">
+          <span className="inline-flex items-center gap-1.5 rounded-full bg-white px-3 py-1.5">
+            <Camera className="size-3.5 text-app-text" />
+            Rasmga olish
+          </span>
+          <span className="inline-flex items-center gap-1.5 rounded-full bg-white px-3 py-1.5">
+            <Images className="size-3.5 text-app-text" />
+            Galereyadan
+          </span>
+        </div>
+      </div>
+      <div className="flex flex-col rounded-[20px] bg-white p-4 text-app-ink shadow-card ring-1 ring-ink/5 transition-transform duration-500 ease-out-expo group-hover:-translate-y-1">
+        <div className="inline-flex w-fit items-center gap-1.5 rounded-full bg-das/10 px-2.5 py-1 text-[11.5px] font-semibold text-das">
+          <Check className="size-3.5" />
+          {found.length} ta soʻz topildi
+        </div>
+        <div className="mt-2.5 flex-1 space-y-2">
+          {found.map(([article, color, word, translation]) => (
+            <div key={word} className="flex flex-wrap items-baseline justify-between gap-x-3 rounded-xl bg-app-bg px-3.5 py-2">
+              <span className="text-[15px] font-bold tracking-[-0.01em]">
+                {article && <span className={cn("mr-1 text-[12.5px] font-semibold", color)}>{article}</span>}
+                {word}
+              </span>
+              <span className="text-[13px] text-[#3a4258]">{translation}</span>
+            </div>
+          ))}
+        </div>
+        <div className="mt-3 flex flex-wrap gap-1.5 text-[12px] font-semibold text-[#3a4258]">
+          {["Kartochka", "Test", "Juftlash"].map((mode) => (
+            <span key={mode} className="rounded-full bg-sun-soft px-2.5 py-1 text-navy-900">
+              {mode}
+            </span>
+          ))}
+        </div>
+      </div>
+    </div>
+  );
+}
+
 function GrammarVisual() {
   const rows = [
     ["der", "den", "Ich sehe den Mann."],
@@ -284,10 +351,20 @@ function GrammarVisual() {
           </div>
           <div className="mt-1 text-[12.5px] leading-snug text-ink-2">das Buch — oʻrta jins, artikl oʻzgarmaydi.</div>
         </div>
-        <div className="flex items-center justify-between rounded-[20px] bg-navy-900 px-4 py-3 text-paper">
-          <span className="text-[13px] font-medium text-paper/75">Har darsda</span>
+        <div className="flex items-center justify-between rounded-[20px] bg-paper-2 px-4 py-3 text-ink">
+          <span className="text-[13px] font-medium text-ink-2">Har darsda</span>
           <span className="font-display text-[17px] font-semibold">10 ta mashq</span>
         </div>
+      </div>
+      <div className="flex items-center gap-3 rounded-[20px] bg-navy-900 px-4 py-3 text-paper sm:col-span-2">
+        <span className="grid size-9 shrink-0 place-items-center rounded-full bg-white/90 text-navy-900 transition-transform duration-500 ease-out-expo group-hover:scale-110">
+          <Play className="size-4 translate-x-px fill-current" />
+        </span>
+        <span className="min-w-0 flex-1">
+          <span className="block text-[14px] font-semibold">Video dars</span>
+          <span className="block text-[12.5px] text-paper/70">Oʻzbekcha tushuntirish · subtitr · A1, A2, B1</span>
+        </span>
+        <span className="shrink-0 font-display text-[17px] font-semibold text-sun">{facts.grammarVideos} ta</span>
       </div>
     </div>
   );

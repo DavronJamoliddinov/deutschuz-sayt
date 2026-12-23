@@ -5,6 +5,7 @@ import { NewsSpotlight } from "@/components/sections/NewsSpotlight";
 import { Approach } from "@/components/sections/Approach";
 import { VocabularyDemo } from "@/components/sections/VocabularyDemo";
 import { ProductShowcase } from "@/components/sections/ProductShowcase";
+import { WhatsNew } from "@/components/sections/WhatsNew";
 import { ExamPrep } from "@/components/sections/ExamPrep";
 import { ExploreLinks } from "@/components/sections/ExploreLinks";
 import { FinalCTA } from "@/components/sections/FinalCTA";
@@ -23,6 +24,7 @@ export default function HomePage() {
       <Approach />
       <VocabularyDemo />
       <ProductShowcase />
+      <WhatsNew />
       <ExamPrep />
       <ExploreLinks />
       <FinalCTA />
